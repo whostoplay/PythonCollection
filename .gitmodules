@@ -1,0 +1,15 @@
+[submodule "RSScord"]
+	path = RSScord
+	url = https://github.com/whostoplay/RSScord.git
+[submodule "CatCam"]
+	path = CatCam
+	url = https://github.com/whostoplay/CatCam.git
+[submodule "DDCLCC"]
+	path = DDCLCC
+	url = https://github.com/whostoplay/DDCLCC.git
+[submodule "AntedeluvianAirwaves"]
+	path = AntedeluvianAirwaves
+	url = https://github.com/whostoplay/AntedeluvianAirwaves.git
+[submodule "WhosToPlayController"]
+	path = WhosToPlayController
+	url = https://github.com/whostoplay/WhosToPlayController.git
